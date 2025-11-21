@@ -1,0 +1,23 @@
+[
+  {
+    "id": "book-001",
+    "title": "Designing Secure Web Apps",
+    "author": "Ayesha Khanna",
+    "description": "Best practices for building secure, privacy-first web applications with modern frameworks.",
+    "coverUrl": "https://images.unsplash.com/photo-1457694587812-e8bf29a43845?auto=format&fit=crop&w=500&q=80",
+    "fileUrl": "/books/secure-web-apps.pdf",
+    "tags": ["security", "architecture"],
+    "createdAt": "2024-09-12T10:00:00.000Z"
+  },
+  {
+    "id": "book-002",
+    "title": "Productive Remote Teams",
+    "author": "Lucia Dominguez",
+    "description": "Strategies to maintain focus, alignment, and shipping velocity for distributed software teams.",
+    "coverUrl": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=500&q=80",
+    "fileUrl": "/books/remote-teams.pdf",
+    "tags": ["culture", "leadership"],
+    "createdAt": "2024-05-03T08:00:00.000Z"
+  }
+]
+

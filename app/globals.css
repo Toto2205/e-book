@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f4f7fb;
+  --foreground: #0f172a;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.glass-panel {
+  @apply bg-white/80 backdrop-blur-lg border border-white/40 rounded-2xl shadow-soft;
+}
+
+.input {
+  @apply w-full rounded-lg border border-slate-200 px-3 py-2 bg-white focus:border-brand-accent focus:ring-1 focus:ring-brand-accent focus:outline-none;
+}
+
